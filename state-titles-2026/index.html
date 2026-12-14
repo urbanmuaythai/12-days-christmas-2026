@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QLD State Titles 2026 | Urban Muaythai</title>
+<meta name="description" content="13 Urban Muaythai fighters, 12 medals and the most golds of any gym at the 2026 QLD State Titles.">
+<meta property="og:title" content="Urban Muaythai at the QLD State Titles 2026">
+<meta property="og:description" content="5 gold, 3 silver, 4 bronze. The most golds of any gym.">
+<meta property="og:image" content="https://urbanmuaythai.github.io/12-days-christmas-2026/state-titles-2026/img/crew.jpg">
+<meta property="og:url" content="https://urbanmuaythai.github.io/12-days-christmas-2026/state-titles-2026/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="img/urban-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --red:#c4161f; --red-d:#7d0d15; --gold:#e8c46a; --gold-l:#f6e2a8; --silver:#d6d9de; --bronze:#e0a477; --ink:#0b0b0b; --cream:#f1ece4; --ease:cubic-bezier(.2,.8,.2,1); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:Inter, Arial, sans-serif; background:var(--ink); color:#fff; line-height:1.55; overflow-x:hidden; }
+  img, video { display:block; max-width:100%; }
+  a { color:inherit; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+  .display { font-family:Anton, Impact, 'Arial Narrow', sans-serif; text-transform:uppercase; letter-spacing:.5px; line-height:.92; }
+  .label { font-family:Oswald, Impact, sans-serif; text-transform:uppercase; letter-spacing:4px; font-size:14px; color:var(--gold); }
+
+  /* ---------- intro ---------- */
+  #intro { position:fixed; inset:0; z-index:100; background:#000; display:grid; place-items:center; pointer-events:none; }
+  #intro img { width:150px; opacity:0; transform:scale(.6); animation:introLogo .9s var(--ease) .1s forwards; }
+  #intro::after { content:""; position:absolute; inset:0; background:var(--red); transform:translateX(-101%); animation:introWipe .7s var(--ease) .85s forwards; }
+  body.ready #intro { animation:introOut .55s var(--ease) forwards; }
+  @keyframes introLogo { to { opacity:1; transform:none; } }
+  @keyframes introWipe { to { transform:translateX(0); } }
+  @keyframes introOut { to { clip-path:inset(0 0 100% 0); } }
+
+  /* ---------- nav ---------- */
+  nav { position:fixed; top:0; left:0; right:0; z-index:50; transition:background .35s, padding .35s; padding:18px 0; }
+  nav.solid { background:rgba(8,8,8,.92); backdrop-filter:blur(8px); padding:8px 0; border-bottom:2px solid var(--red); }
+  nav .wrap { display:flex; justify-content:space-between; align-items:center; }
+  nav img { height:56px; transition:height .35s; }
+  nav.solid img { height:44px; }
+  .btn { display:inline-flex; align-items:center; gap:10px; font-family:Oswald, Impact, sans-serif; text-transform:uppercase; letter-spacing:1.5px; font-size:17px; text-decoration:none; background:var(--gold); color:#111; padding:13px 24px; position:relative; overflow:hidden; transition:transform .25s var(--ease); }
+  .btn::before { content:""; position:absolute; inset:0; background:#fff; transform:translateX(-101%); transition:transform .35s var(--ease); }
+  .btn span { position:relative; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn:hover::before { transform:none; }
+  .btn.ghost { background:transparent; color:#fff; border:1.5px solid rgba(255,255,255,.6); }
+
+  /* ---------- hero ---------- */
+  .hero { position:relative; min-height:100svh; display:flex; align-items:flex-end; overflow:hidden; }
+  .hero video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform:scale(1.08); animation:heroZoom 18s linear infinite alternate; }
+  @keyframes heroZoom { to { transform:scale(1); } }
+  .hero::before { content:""; position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.15) 35%, rgba(10,10,10,.92) 82%, var(--ink) 100%), linear-gradient(90deg, rgba(125,13,21,.55), transparent 60%); }
+  .hero::after { content:""; position:absolute; inset:0; z-index:1; opacity:.18; mix-blend-mode:overlay; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .hero .wrap { position:relative; z-index:2; width:100%; padding-bottom:9vh; padding-top:140px; }
+  .hero h1 { font-size:clamp(64px, 13vw, 190px); margin:16px 0 18px; }
+  .hero h1 .line { display:block; overflow:hidden; }
+  .hero h1 .line > span { display:inline-block; transform:translateY(105%); transition:transform 1s var(--ease); }
+  .hero h1 .gold { background:linear-gradient(100deg, var(--gold) 20%, var(--gold-l) 40%, var(--gold) 60%); background-size:250% 100%; -webkit-background-clip:text; background-clip:text; color:transparent; animation:shine 4.5s linear infinite; }
+  @keyframes shine { from { background-position:150% 0; } to { background-position:-100% 0; } }
+  body.ready .hero h1 .line > span { transform:none; }
+  .hero h1 .line:nth-child(2) > span { transition-delay:.12s; }
+  .hero .sub { font-size:clamp(17px, 1.6vw, 21px); color:#e9e2e2; max-width:560px; }
+  .fade-up { opacity:0; transform:translateY(24px); transition:opacity .9s var(--ease), transform .9s var(--ease); }
+  body.ready .hero .fade-up { opacity:1; transform:none; }
+  body.ready .hero .d1 { transition-delay:.35s; } body.ready .hero .d2 { transition-delay:.5s; } body.ready .hero .d3 { transition-delay:.65s; }
+  .medals { display:flex; gap:12px; margin-top:30px; flex-wrap:wrap; }
+  .medal-box { min-width:120px; padding:14px 18px 12px; background:rgba(0,0,0,.45); backdrop-filter:blur(6px); border-top:4px solid; }
+  .medal-box b { font-family:Anton, Impact, sans-serif; font-size:56px; line-height:1; display:block; font-weight:400; }
+  .medal-box small { font-weight:800; letter-spacing:3px; font-size:12px; }
+  .c-g { color:var(--gold); border-color:var(--gold); } .c-s { color:var(--silver); border-color:var(--silver); } .c-b { color:var(--bronze); border-color:var(--bronze); }
+  .meta { display:flex; gap:22px; flex-wrap:wrap; margin-top:22px; color:#bfb6b6; font-size:14px; }
+  .scroll-cue { position:absolute; z-index:2; right:28px; bottom:30px; writing-mode:vertical-rl; font-family:Oswald, sans-serif; letter-spacing:4px; font-size:12px; color:#ddd; display:flex; align-items:center; gap:12px; }
+  .scroll-cue::after { content:""; width:1px; height:60px; background:linear-gradient(var(--gold), transparent); animation:cue 1.8s ease-in-out infinite; }
+  @keyframes cue { 0% { transform:scaleY(0); transform-origin:top; } 50% { transform:scaleY(1); transform-origin:top; } 51% { transform-origin:bottom; } 100% { transform:scaleY(0); transform-origin:bottom; } }
+
+  /* ---------- marquee ---------- */
+  .marquee { background:var(--red); border-block:2px solid #000; overflow:hidden; transform:rotate(-1.5deg); margin:-10px -20px 0; position:relative; z-index:3; box-shadow:0 10px 30px rgba(0,0,0,.4); }
+  .marquee .track { display:flex; width:max-content; animation:marquee 38s linear infinite; }
+  .marquee span { font-family:Anton, Impact, sans-serif; text-transform:uppercase; font-size:30px; padding:14px 0; white-space:nowrap; display:flex; align-items:center; }
+  .marquee i { width:14px; height:14px; border-radius:50%; display:inline-block; margin:0 26px; box-shadow:inset 0 -3px 0 rgba(0,0,0,.25); }
+  @keyframes marquee { to { transform:translateX(-50%); } }
+
+  /* ---------- stats ---------- */
+  .stats { padding:110px 0 80px; }
+  .stats .grid { display:grid; grid-template-columns:repeat(4, 1fr); border-top:1px solid #2a2a2a; }
+  .stat { padding:30px 10px 0 0; border-right:1px solid #2a2a2a; }
+  .stat:last-child { border:0; }
+  .stat b { font-family:Anton, Impact, sans-serif; font-weight:400; font-size:clamp(64px, 8vw, 110px); line-height:1; display:block; }
+  .stat span { font-family:Oswald, sans-serif; text-transform:uppercase; letter-spacing:3px; color:#a9a2a2; font-size:14px; }
+  .stat:nth-child(1) b { color:#fff; } .stat:nth-child(2) b { color:var(--gold); } .stat:nth-child(3) b { color:var(--gold); } .stat:nth-child(4) b { color:var(--red); }
+
+  /* ---------- section heads ---------- */
+  section { position:relative; }
+  .head { margin-bottom:40px; }
+  .head h2 { font-size:clamp(48px, 7vw, 100px); margin-top:10px; }
+  .head p { color:#b3abab; max-width:560px; margin-top:14px; font-size:17px; }
+
+  /* reveal */
+  .rv { opacity:0; transform:translateY(40px); transition:opacity .9s var(--ease), transform .9s var(--ease); }
+  .rv.in { opacity:1; transform:none; }
+
+  /* ---------- podium ---------- */
+  .podium { background:var(--cream); color:#111; padding:110px 0 100px; clip-path:polygon(0 3vw, 100% 0, 100% calc(100% - 3vw), 0 100%); }
+  .podium .head p { color:#6a6464; }
+  .tier { margin-top:34px; }
+  .tier-label { display:flex; align-items:center; gap:14px; font-family:Oswald, sans-serif; text-transform:uppercase; letter-spacing:4px; font-size:15px; margin-bottom:14px; }
+  .tier-label::after { content:""; flex:1; height:1px; background:#d6cdbd; }
+  .tier-label i { width:22px; height:22px; border-radius:50%; display:inline-block; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill, minmax(205px, 1fr)); gap:12px; }
+  .card { position:relative; overflow:hidden; background:#fff; padding:22px 22px 20px; border-bottom:4px solid; transition:transform .35s var(--ease), box-shadow .35s; }
+  .card:hover { transform:translateY(-6px); box-shadow:0 18px 40px rgba(0,0,0,.12); }
+  .card h3 { font-family:Anton, Impact, sans-serif; font-weight:400; text-transform:uppercase; font-size:28px; line-height:1.05; letter-spacing:.3px; }
+  .card p { font-size:13.5px; color:#6d6767; margin-top:6px; }
+  .card em { display:inline-block; margin-top:12px; font-style:normal; font-weight:800; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; padding:4px 9px; }
+  .card.g { border-color:var(--gold); } .card.g em { background:#111; color:var(--gold); }
+  .card.g::after { content:""; position:absolute; top:0; bottom:0; width:60%; left:-80%; background:linear-gradient(100deg, transparent, rgba(232,196,106,.28), transparent); transform:skewX(-18deg); animation:sweep 5s ease-in-out infinite; }
+  .card.g:nth-child(2)::after { animation-delay:.6s; } .card.g:nth-child(3)::after { animation-delay:1.2s; } .card.g:nth-child(4)::after { animation-delay:1.8s; } .card.g:nth-child(5)::after { animation-delay:2.4s; }
+  @keyframes sweep { 0%, 55% { left:-80%; } 85%, 100% { left:130%; } }
+  .card.s { border-color:#a9aeb6; } .card.s em { background:#e8eaee; color:#333; }
+  .card.b { border-color:var(--bronze); } .card.b em { background:#f6e3d3; color:#7a4520; }
+  .card.x { border-color:#bbb; } .card.x em { background:#eee; color:#555; }
+  .card .num { position:absolute; right:14px; top:8px; font-family:Anton, Impact, sans-serif; font-size:54px; color:rgba(0,0,0,.05); }
+  .src { font-size:13px; color:#8a8282; margin-top:26px; }
+
+  /* ---------- reels ---------- */
+  .reels { padding:120px 0 90px; }
+  .reel-row { display:flex; gap:16px; overflow-x:auto; scroll-snap-type:x mandatory; padding:6px 24px 26px; margin:0 auto; max-width:1180px; scrollbar-width:thin; scrollbar-color:var(--red) #1a1a1a; }
+  .reel { flex:0 0 clamp(220px, 24vw, 280px); scroll-snap-align:start; position:relative; aspect-ratio:9/16; overflow:hidden; background:#111; border-radius:14px; box-shadow:0 20px 40px rgba(0,0,0,.5); transform:translateY(40px) rotate(var(--r, 0deg)); opacity:0; transition:transform .9s var(--ease), opacity .9s var(--ease); }
+  .reel.in { transform:rotate(var(--r, 0deg)); opacity:1; }
+  .reel video { width:100%; height:100%; object-fit:cover; }
+  .reel figcaption { position:absolute; left:0; right:0; bottom:0; padding:50px 16px 16px; background:linear-gradient(transparent, rgba(0,0,0,.85)); font-family:Oswald, sans-serif; text-transform:uppercase; letter-spacing:1.5px; font-size:16px; }
+  .reel::before { content:"\25CF  LIVE FROM STATES"; position:absolute; top:12px; left:12px; z-index:2; font:700 10px/1 Inter, sans-serif; letter-spacing:1.5px; background:var(--red); padding:6px 8px; border-radius:3px; }
+  .reel:nth-child(odd) { --r:-1.2deg; } .reel:nth-child(even) { --r:1.2deg; }
+  .reel:hover { --r:0deg; }
+
+  /* ---------- crew ---------- */
+  .crew { padding:40px 0 120px; }
+  .crew-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; }
+  .crew-grid figure { position:relative; overflow:hidden; background:#111; aspect-ratio:1/1; }
+  .crew-grid figure:first-child { grid-column:span 2; grid-row:span 2; aspect-ratio:auto; }
+  .crew-grid img { width:100%; height:100%; object-fit:cover; object-position:50% 12%; transform:scale(1.05); transition:transform 1.2s var(--ease); will-change:transform; }
+  .crew-grid figure:hover img { transform:scale(1.02) !important; }
+  .crew-grid figcaption { position:absolute; left:0; bottom:0; right:0; padding:40px 16px 14px; background:linear-gradient(transparent, rgba(0,0,0,.85)); font-family:Oswald, sans-serif; text-transform:uppercase; letter-spacing:1.5px; }
+
+  /* ---------- posters ---------- */
+  .posters { padding:110px 0; background:radial-gradient(ellipse at top, #2a0709, var(--ink) 65%); }
+  .poster-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:16px; perspective:900px; }
+  .poster { cursor:zoom-in; transform-style:preserve-3d; transition:transform .25s ease-out, box-shadow .3s; box-shadow:0 14px 30px rgba(0,0,0,.5); opacity:0; }
+  .poster.in { animation:pop .7s var(--ease) forwards; }
+  @keyframes pop { from { opacity:0; transform:scale(.85) translateY(30px); } to { opacity:1; transform:none; } }
+  .poster img { width:100%; aspect-ratio:3/4; object-fit:cover; }
+  .poster-end { display:grid; place-content:center; text-align:center; background:var(--red); aspect-ratio:3/4; }
+  .poster-end b { font-family:Anton, Impact, sans-serif; font-weight:400; font-size:clamp(60px, 8vw, 96px); line-height:.9; display:block; }
+  .poster-end span { font-family:Oswald, sans-serif; letter-spacing:3px; text-transform:uppercase; }
+  .credit { font-size:12px; color:#8b8383; margin-top:18px; }
+  #lightbox { position:fixed; inset:0; z-index:90; background:rgba(0,0,0,.92); display:grid; place-items:center; opacity:0; pointer-events:none; transition:opacity .3s; cursor:zoom-out; padding:20px; }
+  #lightbox.open { opacity:1; pointer-events:auto; }
+  #lightbox img { max-height:90vh; width:auto; box-shadow:0 30px 80px #000; transform:scale(.92); transition:transform .4s var(--ease); }
+  #lightbox.open img { transform:none; }
+
+  /* ---------- thanks + cta ---------- */
+  .thanks { padding:20px 0 110px; }
+  .thanks .grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+  .thanks .t { background:#141414; padding:28px; border-top:3px solid var(--red); }
+  .thanks h3 { font-family:Anton, Impact, sans-serif; font-weight:400; text-transform:uppercase; font-size:30px; color:var(--gold); margin-bottom:8px; }
+  .thanks p { color:#c9c2c2; }
+  .cta { position:relative; overflow:hidden; background:var(--red); padding:130px 0; text-align:center; }
+  .cta::before { content:""; position:absolute; inset:-50%; background:repeating-linear-gradient(-45deg, rgba(0,0,0,.08) 0 30px, transparent 30px 60px); animation:stripes 20s linear infinite; }
+  @keyframes stripes { to { transform:translate(85px, 85px); } }
+  .cta .wrap { position:relative; }
+  .cta h2 { font-size:clamp(46px, 7vw, 104px); }
+  .cta p { max-width:540px; margin:18px auto 34px; font-size:19px; color:#ffe3e4; }
+  .cta-btns { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .cta .btn { font-size:21px; padding:17px 34px; border:0; cursor:pointer; }
+  .cta #shareBtn { animation:pulse 2.4s ease-in-out infinite; }
+  .cta .btn.ghost { border:1.5px solid rgba(255,255,255,.75); }
+  .cta .btn.ghost::before { background:rgba(0,0,0,.25); }
+  .toast { margin-top:18px; font-weight:600; color:#fff; opacity:0; transform:translateY(8px); transition:opacity .3s, transform .3s; }
+  .toast.show { opacity:1; transform:none; }
+  @keyframes pulse { 0%, 100% { box-shadow:0 0 0 0 rgba(232,196,106,.55); } 50% { box-shadow:0 0 0 16px rgba(232,196,106,0); } }
+  footer { background:#000; color:#8c8585; text-align:center; font-size:13px; padding:40px 20px; }
+  footer img { height:84px; margin:0 auto 14px; }
+  footer a { color:var(--gold); }
+
+  @media (max-width:860px) {
+    .stats .grid { grid-template-columns:repeat(2, 1fr); }
+    .stat { border-right:0; border-bottom:1px solid #2a2a2a; padding-bottom:18px; }
+    .crew-grid { grid-template-columns:1fr 1fr; }
+    .crew-grid figure:first-child { aspect-ratio:1/1; }
+    .crew-grid figcaption { font-size:13px; padding:30px 10px 10px; }
+    .crew-grid figure:first-child { grid-column:span 2; grid-row:auto; }
+    .thanks .grid { grid-template-columns:1fr; }
+    .scroll-cue, nav .btn, .dbr { display:none; }
+    .medal-box { min-width:0; flex:1; }
+    .marquee span { font-size:22px; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before, *::after { animation:none !important; transition:none !important; }
+    #intro { display:none; } .rv, .reel, .poster, .fade-up, .hero h1 .line > span { opacity:1 !important; transform:none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div id="intro" aria-hidden="true"><img src="img/urban-logo.png" alt=""></div>
+
+<nav id="nav"><div class="wrap">
+  <img src="img/urban-logo.png" alt="Urban Muaythai">
+  <a class="btn" href="https://www.urbanmuaythai.com/"><span>Train with us</span></a>
+</div></nav>
+
+<header class="hero">
+  <video id="heroVideo" autoplay muted loop playsinline poster="video/hero-poster.jpg" data-wide="video/hero-wide.mp4" data-tall="video/hero-tall.mp4"></video>
+  <div class="wrap">
+    <div class="label fade-up d1">QLD State Titles &middot; 13.12.2026</div>
+    <h1 class="display"><span class="line"><span class="gold">5 Golds.</span></span><span class="line"><span>Top gym.</span></span></h1>
+    <p class="sub fade-up d2">Urban Muaythai won the most gold medals of any gym at the Muay Thai Queensland State Titles.</p>
+    <div class="medals fade-up d3">
+      <div class="medal-box c-g"><b data-count="5">0</b><small>GOLD</small></div>
+      <div class="medal-box c-s"><b data-count="3">0</b><small>SILVER</small></div>
+      <div class="medal-box c-b"><b data-count="4">0</b><small>BRONZE</small></div>
+    </div>
+    <div class="meta fade-up d3"><span>Sunday 13 December 2026</span><span>Eagle Sports Complex, Brisbane</span></div>
+  </div>
+  <div class="scroll-cue">SCROLL</div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="stats"><div class="wrap">
+  <div class="grid">
+    <div class="stat rv"><b data-count="13">0</b><span>Fighters</span></div>
+    <div class="stat rv"><b data-count="12">0</b><span>Medals</span></div>
+    <div class="stat rv"><b data-count="5">0</b><span>Gold medals</span></div>
+    <div class="stat rv"><b data-count="5">0</b><span>Wins by TKO</span></div>
+  </div>
+</div></section>
+
+<section class="podium"><div class="wrap">
+  <div class="head rv"><div class="label" style="color:#a3121c">01 &middot; The results</div><h2 class="display">The podium</h2><p>Every Urban fighter, every result.</p></div>
+
+  <div class="tier"><div class="tier-label rv"><i style="background:var(--gold)"></i>Gold</div>
+    <div class="cards">
+      <div class="card g rv"><span class="num">01</span><h3>Gareth Baker Mirko</h3><p>Adult C-Class &middot; 81kg tournament</p><em>3 fights &middot; 3 TKOs</em></div>
+      <div class="card g rv"><span class="num">02</span><h3>Shaun Kirby</h3><p>Adult C-Class &middot; 91kg</p><em>Won by TKO</em></div>
+      <div class="card g rv"><span class="num">03</span><h3>Noah Walsh</h3><p>16&ndash;17 C-Class &middot; 84kg</p><em>Won by TKO</em></div>
+      <div class="card g rv"><span class="num">04</span><h3>Aanya Stuckey</h3><p>Adult C-Class &middot; 54kg</p><em>Won on points</em></div>
+      <div class="card g rv"><span class="num">05</span><h3>Austin Peck</h3><p>16&ndash;17 C-Class &middot; 71kg</p><em>Won on points</em></div>
+    </div>
+  </div>
+  <div class="tier"><div class="tier-label rv"><i style="background:var(--silver)"></i>Silver</div>
+    <div class="cards">
+      <div class="card s rv"><h3>Magnus Lund</h3><p>16&ndash;17 C-Class &middot; 71kg</p><em>Final vs teammate Austin</em></div>
+      <div class="card s rv"><h3>Ashton Phelan</h3><p>14&ndash;15 B-Class &middot; 48kg</p><em>Final</em></div>
+      <div class="card s rv"><h3>Fraser Button</h3><p>16&ndash;17 C-Class &middot; 75kg</p><em>Final</em></div>
+    </div>
+  </div>
+  <div class="tier"><div class="tier-label rv"><i style="background:var(--bronze)"></i>Bronze</div>
+    <div class="cards">
+      <div class="card b rv"><h3>Ethan Harris</h3><p>12&ndash;13 A-Class &middot; 36kg tournament</p><em>Semi-final</em></div>
+      <div class="card b rv"><h3>Ana Seslic</h3><p>16&ndash;17 A-Class &middot; 54kg tournament</p><em>Semi-final</em></div>
+      <div class="card b rv"><h3>Liam Maundrell</h3><p>Adult C-Class &middot; 75kg tournament</p><em>Semi-final</em></div>
+      <div class="card b rv"><h3>Brandon Reid</h3><p>Adult C-Class &middot; 86kg tournament</p><em>Semi-final</em></div>
+    </div>
+  </div>
+  <div class="tier"><div class="tier-label rv"><i style="background:#bbb"></i>Exhibition</div>
+    <div class="cards">
+      <div class="card x rv"><h3>Chelsea Hoang</h3><p>Adult C-Class &middot; 60kg</p><em>Exhibition bout</em></div>
+    </div>
+  </div>
+  <p class="src">Results from the official MTQ State Titles fight card.</p>
+</div></section>
+
+<section class="reels">
+  <div class="wrap"><div class="head rv"><div class="label">02 &middot; Fight day</div><h2 class="display">Ringside</h2><p>Straight from our stories on the day.</p></div></div>
+  <div class="reel-row">
+    <figure class="reel"><video muted loop playsinline preload="none" poster="video/reel-1.jpg" data-src="video/reel-1.mp4"></video><figcaption>In the ring</figcaption></figure>
+    <figure class="reel"><video muted loop playsinline preload="none" poster="video/reel-2.jpg" data-src="video/reel-2.mp4"></video><figcaption>Boys going hard</figcaption></figure>
+    <figure class="reel"><video muted loop playsinline preload="none" poster="video/reel-3.jpg" data-src="video/reel-3.mp4"></video><figcaption>3 fights at once</figcaption></figure>
+    <figure class="reel"><video muted loop playsinline preload="none" poster="video/reel-4.jpg" data-src="video/reel-4.mp4"></video><figcaption>Every round counts</figcaption></figure>
+    <figure class="reel"><video muted loop playsinline preload="none" poster="video/reel-5.jpg" data-src="video/reel-5.mp4"></video><figcaption>Job done</figcaption></figure>
+    <figure class="reel"><video muted loop playsinline preload="none" poster="video/reel-6.jpg" data-src="video/reel-6.mp4"></video><figcaption>Top of the table</figcaption></figure>
+  </div>
+</section>
+
+<section class="crew"><div class="wrap">
+  <div class="head rv"><div class="label">03 &middot; The crew</div><h2 class="display">One team</h2></div>
+  <div class="crew-grid">
+    <figure class="rv"><img class="px" src="img/crew.jpg" alt="The Urban Muaythai crew at the 2026 QLD State Titles"><figcaption>The Urban crew</figcaption></figure>
+    <figure class="rv"><img class="px" src="img/shaun.jpg" alt="Shaun Kirby with his gold medal"><figcaption>Shaun &middot; gold by TKO</figcaption></figure>
+    <figure class="rv"><img class="px" src="img/aanya.jpg" alt="Aanya Stuckey with her gold medal and her coach"><figcaption>Aanya &middot; gold</figcaption></figure>
+    <figure class="rv"><img class="px" src="img/medals.jpg" alt="Two Urban fighters with their medals and their coach"><figcaption>Medals all round</figcaption></figure>
+    <figure class="rv"><img class="px" src="img/girls.jpg" alt="Urban members in team shirts at the State Titles"><figcaption>The Muaythai girls</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="posters"><div class="wrap">
+  <div class="head rv"><div class="label">04 &middot; Fight week</div><h2 class="display">The match-ups</h2><p>The official posters for every Urban fighter. Tap one to see it full size.</p></div>
+  <div class="poster-grid" id="posters"></div>
+  <p class="credit">Match-up posters: Muaythai Queensland (@muaythaiqld)</p>
+</div></section>
+
+<section class="thanks"><div class="wrap grid">
+  <div class="t rv"><h3>The corners</h3><p>Our coaches worked every corner, every round, first bout to last.</p></div>
+  <div class="t rv"><h3>The crew</h3><p>The volunteers who gave up their Sunday to help run the day.</p></div>
+  <div class="t rv"><h3>The crowd</h3><p>Everyone who made the trip to Brisbane. Our fighters heard every cheer.</p></div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <div class="label rv" style="color:#ffe3e4">Bring a mate</div>
+  <h2 class="display rv">Know someone keen<br class="dbr"> to start Muaythai?</h2>
+  <p class="rv">Send them this page. Our 28-day Kickstarter is built for day one: no experience and no fitness level needed.</p>
+  <div class="cta-btns rv">
+    <button class="btn" id="shareBtn" type="button"><span>Share with a friend</span></button>
+    <a class="btn ghost" href="https://www.urbanmuaythai.com/kickstarter-program/"><span>See the Kickstarter &rarr;</span></a>
+  </div>
+  <div class="toast" id="toast">Link copied. Paste it to your mate.</div>
+</div></section>
+
+<footer>
+  <img src="img/urban-logo.png" alt="Urban Muaythai">
+  Urban Muaythai &middot; Changing lives through the magic of Muaythai &middot; <a href="https://www.instagram.com/urbanmuaythaigym/">@urbanmuaythaigym</a>
+</footer>
+
+<div id="lightbox"><img alt=""></div>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Intro, then reveal the hero
+  const start = () => { document.body.classList.add('ready'); countUp(document.querySelectorAll('.medal-box b')); };
+  if (reduce) start(); else setTimeout(start, 1500);
+  setTimeout(() => document.getElementById('intro').remove(), 2300);
+
+  // Hero video: wide on landscape screens, tall on portrait
+  const hv = document.getElementById('heroVideo');
+  const pickHero = () => { const want = innerWidth / innerHeight < 0.9 ? hv.dataset.tall : hv.dataset.wide; if (!hv.src.endsWith(want)) { hv.src = want; hv.play().catch(() => {}); } };
+  pickHero(); addEventListener('resize', pickHero);
+
+  // Nav turns solid after the hero starts scrolling
+  const nav = document.getElementById('nav');
+  addEventListener('scroll', () => nav.classList.toggle('solid', scrollY > 60), { passive: true });
+
+  // Marquee of fighters
+  const fighters = [['Gareth Baker Mirko','g'],['Shaun Kirby','g'],['Noah Walsh','g'],['Aanya Stuckey','g'],['Austin Peck','g'],['Magnus Lund','s'],['Ashton Phelan','s'],['Fraser Button','s'],['Ethan Harris','b'],['Ana Seslic','b'],['Liam Maundrell','b'],['Brandon Reid','b'],['Chelsea Hoang','x']];
+  const col = { g:'var(--gold)', s:'var(--silver)', b:'var(--bronze)', x:'#fff' };
+  const one = fighters.map(([n, m]) => `<span>${n}<i style="background:${col[m]}"></i></span>`).join('');
+  document.getElementById('track').innerHTML = one + one;
+
+  // Poster wall
+  const posters = ['gareth-baker-mirko','shaun-kirby','noah-walsh','aanya-stuckey','austin-peck','ashton-phelan','fraser-button','ethan-harris','ana-seslic','liam-maundrell','brandon-reid'];
+  const pg = document.getElementById('posters');
+  pg.innerHTML = posters.map(p => `<div class="poster"><img loading="lazy" src="img/posters/${p}.jpg" alt="QLD State Titles 2026 match-up poster: ${p.replace(/-/g,' ')}"></div>`).join('')
+    + `<div class="poster poster-end"><b>13</b><span>Fighters</span><span style="color:var(--gold)">12 medals</span></div>`;
+  pg.querySelectorAll('.poster').forEach((el, i) => {
+    el.style.animationDelay = (i % 4) * 0.08 + 's';
+    el.addEventListener('mousemove', e => { const r = el.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; el.style.transform = `rotateY(${x * 14}deg) rotateX(${-y * 14}deg) scale(1.04)`; });
+    el.addEventListener('mouseleave', () => el.style.transform = '');
+  });
+  const lb = document.getElementById('lightbox');
+  pg.addEventListener('click', e => { const img = e.target.closest('.poster img'); if (!img) return; lb.querySelector('img').src = img.src; lb.classList.add('open'); });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  addEventListener('keydown', e => e.key === 'Escape' && lb.classList.remove('open'));
+
+  // Share with a friend: native share sheet on phones, copy link elsewhere
+  const toast = document.getElementById('toast');
+  document.getElementById('shareBtn').addEventListener('click', async () => {
+    const data = { title: 'Urban Muaythai at the QLD State Titles', text: 'Check out Urban Muaythai. 5 golds at the State Titles! Their Kickstarter is made for beginners:', url: location.href };
+    if (navigator.share) { try { await navigator.share(data); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    try { await navigator.clipboard.writeText(location.href); } catch (e) { prompt('Copy this link:', location.href); return; }
+    toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 2600);
+  });
+
+  // Count-up numbers
+  function countUp(els) {
+    els.forEach(el => {
+      const to = +el.dataset.count; if (reduce) { el.textContent = to; return; }
+      const t0 = performance.now(), dur = 1300;
+      const step = t => { const k = Math.min(1, (t - t0) / dur); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    });
+  }
+
+  // Scroll reveals (staggered within each parent)
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (!en.isIntersecting) return;
+    const el = en.target, sibs = [...el.parentElement.children].filter(c => c.matches('.rv, .reel, .poster'));
+    el.style.transitionDelay = (sibs.indexOf(el) % 6) * 0.08 + 's';
+    el.classList.add('in'); io.unobserve(el);
+    const nums = el.querySelectorAll('[data-count]'); if (nums.length && !el.closest('.hero')) countUp(nums);
+  }), { threshold: 0.15 });
+  document.querySelectorAll('.rv, .reel, .poster').forEach(el => io.observe(el));
+
+  // Story videos play only while on screen
+  const vio = new IntersectionObserver(entries => entries.forEach(en => {
+    const v = en.target;
+    if (en.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause();
+  }), { threshold: 0.4 });
+  document.querySelectorAll('.reel video').forEach(v => vio.observe(v));
+
+  // Gentle parallax on the crew photos
+  if (!reduce) {
+    const pxs = [...document.querySelectorAll('.px')];
+    const tick = () => { pxs.forEach(img => { const r = img.parentElement.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; const k = (r.top + r.height / 2 - innerHeight / 2) / innerHeight; img.style.transform = `scale(1.05) translateY(${k * -12}px)`; }); requestAnimationFrame(tick); };
+    tick();
+  }
+})();
+</script>
+</body>
+</html>
