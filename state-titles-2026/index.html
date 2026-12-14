@@ -202,6 +202,12 @@
     *, *::before, *::after { animation:none !important; transition:none !important; }
     #intro { display:none; } .rv, .reel, .poster, .fade-up, .hero h1 .line > span { opacity:1 !important; transform:none !important; }
   }
+  /* ---------- 60 s film ---------- */
+  .film { padding:110px 0 20px; }
+  .film .frame { position:relative; width:min(380px, 86vw); margin:34px auto 0; aspect-ratio:9/16; border-radius:18px; overflow:hidden; background:#111; box-shadow:0 30px 70px rgba(0,0,0,.6), 0 0 0 1px rgba(232,196,106,.35); }
+  .film video { width:100%; height:100%; object-fit:cover; display:block; }
+  .film .head { text-align:center; }
+  .film .head p { margin-left:auto; margin-right:auto; }
 </style>
 </head>
 <body>
@@ -274,6 +280,11 @@
     </div>
   </div>
   <p class="src">Results from the official MTQ State Titles fight card.</p>
+</div></section>
+
+<section class="film" id="film"><div class="wrap">
+  <div class="head rv"><div class="label">The film</div><h2 class="display">60 seconds of States</h2><p>Sound on. Then send it to a mate who&rsquo;s keen to start.</p></div>
+  <div class="frame rv"><video controls playsinline preload="metadata" poster="video/recap-60s.jpg" src="video/recap-60s.mp4"></video></div>
 </div></section>
 
 <section class="reels">
