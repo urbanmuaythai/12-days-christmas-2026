@@ -138,6 +138,13 @@
   .reel:hover { --r:0deg; }
 
   /* ---------- crew ---------- */
+  .day { padding:20px 0 110px; }
+  .day-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; }
+  .day-grid figure { position:relative; overflow:hidden; background:#111; aspect-ratio:3/4; margin:0; }
+  .day-grid img { width:100%; height:100%; object-fit:cover; object-position:50% 20%; transition:transform 1.2s var(--ease); }
+  .day-grid figure:hover img { transform:scale(1.04); }
+  .day-grid figcaption { position:absolute; left:0; bottom:0; right:0; padding:40px 14px 12px; background:linear-gradient(transparent, rgba(0,0,0,.85)); font-family:Oswald, sans-serif; text-transform:uppercase; letter-spacing:1.5px; font-size:14px; }
+  @media (max-width:760px) { .day-grid { grid-template-columns:1fr 1fr; } }
   .crew { padding:40px 0 120px; }
   .crew-grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; }
   .crew-grid figure { position:relative; overflow:hidden; background:#111; aspect-ratio:1/1; }
@@ -273,10 +280,9 @@
       <div class="card b rv"><h3>Brandon Reid</h3><p>Adult C-Class &middot; 86kg tournament</p><em>Semi-final</em></div>
     </div>
   </div>
-  <div class="tier"><div class="tier-label rv"><i style="background:#bbb"></i>Exhibition &amp; bonus win</div>
+  <div class="tier"><div class="tier-label rv"><i style="background:#bbb"></i>Exhibition</div>
     <div class="cards">
       <div class="card x rv"><h3>Chelsea Hoang</h3><p>Adult C-Class &middot; 60kg</p><em>Exhibition bout</em></div>
-      <div class="card g bonus rv"><span class="num">&#9733;</span><h3>Chelsea Hoang</h3><p>Bonus win &middot; Destiny 33 &middot; Sat 28 Nov</p><em>Won her fight</em></div>
     </div>
   </div>
   <p class="src">Results from the official MTQ State Titles fight card.</p>
@@ -310,8 +316,26 @@
   </div>
 </div></section>
 
+<section class="day"><div class="wrap">
+  <div class="head rv"><div class="label">04 &middot; The day</div><h2 class="display">Medal moments</h2><p>Photos from the day.</p></div>
+  <div class="day-grid">
+    <figure class="rv"><img loading="lazy" src="img/day/6812.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: weigh-ins"><figcaption>Weigh-ins</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6830.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: game-day crew"><figcaption>Game-day crew</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6891.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: in the ring"><figcaption>In the ring</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6943.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: hand raised"><figcaption>Hand raised</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6905.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: gold"><figcaption>Gold</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6904.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: medal & coach"><figcaption>Medal &amp; coach</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6909.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: medal moment"><figcaption>Medal moment</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6916.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: proud corner"><figcaption>Proud corner</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6930.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: medals"><figcaption>Medals</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6931.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: team urban"><figcaption>Team Urban</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6933.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: coach & fighters"><figcaption>Coach &amp; fighters</figcaption></figure>
+    <figure class="rv"><img loading="lazy" src="img/day/6945.jpg" alt="Urban Muaythai at the 2026 QLD State Titles: earned"><figcaption>Earned</figcaption></figure>
+  </div>
+</div></section>
+
 <section class="posters"><div class="wrap">
-  <div class="head rv"><div class="label">04 &middot; Fight week</div><h2 class="display">The match-ups</h2><p>The official posters for every Urban fighter. Tap one to see it full size.</p></div>
+  <div class="head rv"><div class="label">05 &middot; Fight week</div><h2 class="display">The match-ups</h2><p>The official posters for every Urban fighter. Tap one to see it full size.</p></div>
   <div class="poster-grid" id="posters"></div>
   <p class="credit">Match-up posters: Muaythai Queensland (@muaythaiqld)</p>
 </div></section>
