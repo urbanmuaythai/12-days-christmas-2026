@@ -22,7 +22,7 @@ h2{font-size:clamp(32px,4vw,54px)}.mu{color:var(--mu)}
 .course{display:grid;grid-template-columns:minmax(0,1fr) 348px;gap:18px}
 .pl{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#e9eef0}
 .pl>video{display:block;width:100%;height:100%;object-fit:cover}
-.start{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;padding:28px;background:linear-gradient(90deg,rgba(12,12,13,.0) 40%,transparent)}
+.start{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;padding:28px 28px 28px 44px;background:linear-gradient(90deg,rgba(12,12,13,.0) 40%,transparent)}
 .start span.b{display:flex;align-items:center;gap:16px;background:#0c0c0d;color:#fff;border-radius:12px;padding:12px 24px 12px 12px;font-weight:650;font-size:19px;line-height:1.25;transition:background .18s}.start small{display:block;font-weight:450;font-size:15px;color:#c9c8c3}
 .start i{width:56px;height:56px;border-radius:9px;background:var(--y);display:grid;place-items:center;flex:none}.start i::after,.mv i::after{content:"";border:10px solid transparent;border-left:16px solid #141306;border-right:0;margin-left:3px}.start:hover .b{background:#232326}
 .over{position:absolute;inset:0;background:var(--s1);display:grid;grid-template-columns:1.25fr 1fr;animation:in .35s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{opacity:0;transform:translateY(10px)}}
@@ -66,7 +66,7 @@ dialog .btn.pri{width:100%}.call{margin-top:16px;text-align:center}
 @media(max-width:760px){.w{width:calc(100% - 36px)}.path{padding-inline:18px;margin-inline:-18px}.path li{scroll-margin-left:18px}
 .hd .w{height:60px;gap:12px}.hd img{width:50px}.hd .tel{display:none}.hd .btn{margin-left:auto}.hd.stuck .btn{visibility:hidden}
 .intro{display:block;padding:18px 0 18px}h1{font-size:clamp(34px,10.4vw,46px)}.intro p{margin-top:10px}
-.pl{margin-inline:-18px;border-radius:0}.start{padding:14px 18px}.start span.b{font-size:17px;padding:8px 18px 8px 8px;gap:12px}.start i{width:46px;height:46px}.start small{font-size:14px}
+.pl{margin-inline:-18px;border-radius:0}.start{padding:14px 18px;justify-content:flex-end}.gate .fine{padding-left:52px}.start span.b{font-size:17px;padding:8px 18px 8px 8px;gap:12px}.start i{width:46px;height:46px}.start small{font-size:14px}
 .pl{aspect-ratio:1/1.16}.pl.tall{aspect-ratio:9/16;max-height:calc(100svh - 62px);width:auto;background:#0c0c0d}.pl.tall>#v{object-fit:contain}
 .pl>#hl{inset:auto 0 0;height:86%;object-position:43% 0;-webkit-mask:linear-gradient(transparent,#000 14%);mask:linear-gradient(transparent,#000 14%)}.mvn{left:18px;right:0;top:12px;bottom:auto;font-size:15.5cqw;mix-blend-mode:normal}.mvn.two{font-size:10.4cqw;top:18px}.mvn.two{flex-direction:row;justify-content:flex-start;gap:.22em}
 html{scroll-padding-top:60px}.full .w{bottom:100px}.full .btn{display:none}.full p{margin-bottom:0}
@@ -222,6 +222,9 @@ addEventListener("scroll",ask,{passive:true});addEventListener("resize",function
 var im=document.querySelector(".cmp img");im.classList.add("rv","im");new IntersectionObserver(function(e,o){if(e[0].isIntersecting){im.classList.add("on");o.disconnect()}},{threshold:.15}).observe(document.querySelector(".cmp"));
 [].forEach.call(document.querySelectorAll(".facts li,dialog .fg label"),function(e){e.style.setProperty("--d",[].indexOf.call(e.parentNode.children,e))})}
 document.addEventListener("visibilitychange",function(){if(teaser&&!document.hidden)hl.play().catch(function(){})});
-var n=0;while(n<7&&mem.done.indexOf(n)>-1&&(n===0?mem.lead:true))n++;open(n,false);
+/* email links: ?step=1 to 8 opens that lesson unlocked, ?step=all opens the next one they haven't watched, ?start=kickstarter opens the call back form */
+var lq=new URLSearchParams(location.search),st=lq.get("step"),ks=lq.get("start")==="kickstarter",sn=/^[1-8]$/.test(st||"")?+st-1:-1;
+if(sn>-1||st==="all"||ks){if(!mem.lead&&(sn>-1||st==="all")){mem.lead={name:"",mobile:"",email:""};save()}lq.delete("step");lq.delete("start");try{history.replaceState(null,"",location.pathname+(lq.toString()?"?"+lq:"")+location.hash)}catch(e){}}
+var n=0;while(n<7&&mem.done.indexOf(n)>-1&&(n===0?mem.lead:true))n++;open(sn>-1?sn:n,false);if(ks)sheet("Email");
 })();
 </script></body></html>
