@@ -218,7 +218,7 @@ $("dayS").onchange=times;
 /* quick question after a lesson (from Step 2, only when we know who they are). Answers go to the Google Sheet and into the two WhatsApp alerts */
 mem.notes=mem.notes||{};
 function asks(){var L=mem.lead;return cur>0&&!!(L&&L.name&&L.email)&&!mem.notes[cur]}
-function said(){var o=[];for(var i=1;i<8;i++){var n=mem.notes[i];if(n)o.push("Step "+(i+1)+": "+n.f+(n.t?" ("+n.t+")":""))}return o.join(" | ").slice(0,700)||"None yet"}
+function said(){var o=[];for(var i=1;i<8;i++){var n=mem.notes[i];if(n)o.push("Step "+(i+1)+": "+n.f+(n.t?" ("+n.t+")":""))}return o.join("; ").replace(/[|\\\s]+/g," ").slice(0,700)||"None yet"}
 function tel(m){var d=m.replace(/\D/g,"").replace(/^61(?=\d{9}$)/,"0");return d.length===10?d.slice(0,4)+" "+d.slice(4,7)+" "+d.slice(7):"("+d+")"}
 function plain(t){return /^[=+\-@]/.test(t)?"("+t+")":t}
 function post(){var L=mem.lead;if(C.draft||!C.notesHook||!L||!L.email)return;Object.keys(mem.notes).forEach(function(k){var n=mem.notes[k];if(n.s||n.w)return;n.w=1;fetch(C.notesHook,{method:"POST",keepalive:true,body:new URLSearchParams({name:plain(L.name),mobile:tel(L.mobile),email:plain(L.email),step:(+k+1)+". "+S[k][0],felt:n.f,note:plain(n.t||""),date:n.d})}).then(function(r){delete n.w;if(r.ok)n.s=1;save()}).catch(function(){delete n.w})})}
